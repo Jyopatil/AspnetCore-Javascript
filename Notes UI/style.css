@@ -85,3 +85,10 @@ body {
   margin-bottom: 10px;
   font-size: 13px;
 }
+
+.btn-delete{
+  background-color: #e91212 !important;
+}
+.hidden{
+  display: none;
+}
