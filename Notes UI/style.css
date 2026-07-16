@@ -9,7 +9,8 @@ body {
   width: 100%;
   height: 100vh;
 }
-.container{
+
+.container {
   width: 100%;
   height: 100vh;
   display: flex;
@@ -17,14 +18,16 @@ body {
   align-items: flex-start;
 
 }
-.notes_sidebar{
+
+.notes_sidebar {
   width: 400px;
   height: 100vh;
   border-right: 2px solid #696868;
   padding: 50px;
-  
+
 }
-.notes_sidebar input{
+
+.notes_sidebar input {
   width: 100%;
   margin-bottom: 10px;
   font-size: 13px;
@@ -32,7 +35,7 @@ body {
 
 }
 
-.notes_sidebar textarea{
+.notes_sidebar textarea {
   width: 100%;
   margin-bottom: 10px;
   font-size: 13px;
@@ -40,18 +43,18 @@ body {
   max-width: 100%;
 }
 
-.notes_sidebar button{
- margin-bottom: 10px;
- outline: none;
- border: none;
- background-color: #353535;
- color: #fff;
- padding: 10px 20px;
- border-radius: 3px;
- cursor: pointer;
+.notes_sidebar button {
+  margin-bottom: 10px;
+  outline: none;
+  border: none;
+  background-color: #353535;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 3px;
+  cursor: pointer;
 }
 
-.notes_container{
+.notes_container {
   width: 100%;
   padding: 50px;
   flex: 1;
@@ -61,7 +64,8 @@ body {
   justify-content: center;
 
 }
-.note{
+
+.note {
   background-color: #EEE;
   padding: 30px;
   width: 25%;
@@ -70,12 +74,12 @@ body {
   margin-bottom: 30px;
 }
 
-.note h3{
- margin-bottom: 10px;
+.note h3 {
+  margin-bottom: 10px;
 
 }
 
-.note p{
+.note p {
   max-height: 200px;
   overflow: auto;
   margin-bottom: 10px;
